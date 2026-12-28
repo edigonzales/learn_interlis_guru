@@ -5,7 +5,7 @@ Ab hier kapselst du einen Typ in einer `DOMAIN` und ergänzt zusätzlich eine kl
 
 Lege im TOPIC die DOMAIN BuildingName = TEXT*100 an und ergänze in Building das Attribut Usage als Enumeration mit residential, commercial und public.
 
-interlis-lab::labs/03-domain-und-enum.json[title="Selbst ausprobieren"]
+web-component::interlis-lab[src="labs/03-domain-und-enum.json",label="Selbst ausprobieren"]
 
 .Musterlösung
 [%collapsible]

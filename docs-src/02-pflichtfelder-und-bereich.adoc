@@ -5,7 +5,7 @@ Jetzt kommt ein zweiter Schritt dazu: ein obligatorisches Textfeld und ein Zahle
 
 Ergänze in der Klasse Building die Attribute Name als MANDATORY TEXT*100 und Floors als Bereich 1 .. 60.
 
-interlis-lab::labs/02-pflichtfelder-und-bereich.json[title="Selbst ausprobieren"]
+web-component::interlis-lab[src="labs/02-pflichtfelder-und-bereich.json",label="Selbst ausprobieren"]
 
 .Musterlösung
 [%collapsible]

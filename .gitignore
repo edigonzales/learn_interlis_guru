@@ -101,3 +101,6 @@ $RECYCLE.BIN/
 hs_err_pid*
 replay_pid*
 /biblios.local.yml
+
+/components/
+/web-components.yml

@@ -5,7 +5,7 @@ Der Einstieg beginnt bewusst klein: eine einzelne Klasse mit genau einem Attribu
 
 Ergänze in der Klasse Building ein Attribut Name vom Typ TEXT*100.
 
-interlis-lab::labs/01-erste-klasse.json[title="Selbst ausprobieren"]
+web-component::interlis-lab[src="labs/01-erste-klasse.json",label="Selbst ausprobieren"]
 
 .Musterlösung
 [%collapsible]

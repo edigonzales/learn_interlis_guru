@@ -30,48 +30,22 @@ jobs:
           distribution: temurin
           java-version: '25'
 
-      - name: Resolve latest snapshot metadata
-        id: snapshot
-        shell: bash
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Install verified release and check lessons
+        env:
+          COMPONENT_RELEASE_BASE: ${{ vars.COMPONENT_RELEASE_BASE }}
         run: |
-          set -euo pipefail
-
-          BASE_URL="https://jars.sogeo.services/snapshots/guru/interlis/thoth-biblios/0.0.1-SNAPSHOT"
-          METADATA_URL="${BASE_URL}/maven-metadata.xml"
-
-          echo "Fetching snapshot metadata: ${METADATA_URL}"
-          curl -fsSL "${METADATA_URL}" -o maven-metadata.xml
-
-          TIMESTAMP="$(grep -oPm1 '(?<=<timestamp>)[^<]+' maven-metadata.xml || true)"
-          BUILD_NUMBER="$(grep -oPm1 '(?<=<buildNumber>)[^<]+' maven-metadata.xml || true)"
-
-          if [ -z "${TIMESTAMP}" ] || [ -z "${BUILD_NUMBER}" ]; then
-            echo "Failed to parse <timestamp> or <buildNumber> from maven-metadata.xml"
-            exit 1
-          fi
-
-          VERSION="0.0.1-${TIMESTAMP}-${BUILD_NUMBER}"
-          JAR_NAME="thoth-biblios-${VERSION}-all.jar"
-          JAR_URL="${BASE_URL}/${JAR_NAME}"
-
-          echo "Resolved snapshot version: ${VERSION}"
-          echo "Resolved JAR URL: ${JAR_URL}"
-
-          echo "jar_name=${JAR_NAME}" >> "$GITHUB_OUTPUT"
-          echo "jar_url=${JAR_URL}" >> "$GITHUB_OUTPUT"
-
-      - name: Download snapshot JAR
-        shell: bash
-        run: |
-          set -euo pipefail
-          curl -fL "${{ steps.snapshot.outputs.jar_url }}" -o "${{ steps.snapshot.outputs.jar_name }}"
-          ls -lh "${{ steps.snapshot.outputs.jar_name }}"
-
+          set -eu
+          ./scripts/install.sh
+          for lesson in docs-src/labs/*.json; do node build/check-lessons.mjs "$lesson"; done
       - name: Build HTML documentation site
         shell: bash
         run: |
           set -euo pipefail
-          java -jar "${{ steps.snapshot.outputs.jar_name }}" build --config ./biblios.yml
+          java -jar build/biblios.jar build --config ./biblios.yml
           test -d ./site
           test -f ./site/index.html
 

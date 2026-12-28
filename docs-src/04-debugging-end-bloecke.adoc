@@ -5,7 +5,7 @@ In dieser Aufgabe gehst du stärker über Compilerfehler: ein fehlendes Semikolo
 
 Kompiliere das Modell, behebe das fehlende Semikolon und ordne die END-Blöcke wieder korrekt zu.
 
-interlis-lab::labs/04-debugging-end-bloecke.json[title="Selbst ausprobieren"]
+web-component::interlis-lab[src="labs/04-debugging-end-bloecke.json",label="Selbst ausprobieren"]
 
 .Musterlösung
 [%collapsible]
