@@ -3,4 +3,23 @@
 
 Der Einstieg beginnt bewusst klein: eine einzelne Klasse mit genau einem Attribut.
 
-interlis-lab::labs/01-erste-klasse.json[storage-key=demo-ili-lab-01-erste-klasse,title="Übung 1: Deine erste Klasse"]
+Ergänze in der Klasse Building ein Attribut Name vom Typ TEXT*100.
+
+interlis-lab::labs/01-erste-klasse.json[title="Selbst ausprobieren"]
+
+.Musterlösung
+[%collapsible]
+====
+[source,interlis]
+----
+INTERLIS 2.4;
+
+MODEL SimpleBuilding (de) AT "https://example.com" VERSION "2026-05-19" =
+  TOPIC Data =
+    CLASS Building =
+      Name : TEXT*100;
+    END Building;
+  END Data;
+END SimpleBuilding.
+----
+====

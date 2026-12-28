@@ -1,21 +1,33 @@
 {
-  "id": "demo-04-debugging-end-bloecke",
-  "title": "Debugging von END-Blöcken",
-  "type": "debugging",
-  "level": "intermediate",
-  "goal": "Du kannst Compilerfehler nutzen, um eine fehlerhafte Blockstruktur systematisch zu korrigieren.",
-  "task": "Kompiliere das Modell, behebe das fehlende Semikolon und ordne die END-Blöcke wieder korrekt zu.",
+  "id": "04-debugging-end-bloecke",
+  "mode": "exercise",
+  "question": "Kompiliere das Modell, behebe das fehlende Semikolon und ordne die END-Blöcke wieder korrekt zu.",
+  "entry": "Aufgabe.ili",
   "initialCode": "INTERLIS 2.4;\n\nMODEL BrokenStructure (de) AT \"https://example.com\" VERSION \"2026-05-19\" =\n  TOPIC Data =\n    CLASS Building =\n      Name : TEXT*100\n      Usage : (residential, commercial, public);\n    END Data;\n  END Building;\nEND BrokenStructure.\n",
   "hints": [
-    { "text": "Achte zuerst auf die erste Fehlermeldung. Ein fehlendes Semikolon kann Folgefehler auslösen." },
-    { "text": "Die Reihenfolge der Blockenden lautet CLASS, dann TOPIC, dann MODEL." },
-    { "text": "Die korrekte Folge am Ende ist END Building; und danach END Data;" }
+    "Achte zuerst auf die erste Fehlermeldung. Ein fehlendes Semikolon kann Folgefehler auslösen.",
+    "Die Reihenfolge der Blockenden lautet CLASS, dann TOPIC, dann MODEL.",
+    "Die korrekte Folge am Ende ist END Building; und danach END Data;"
   ],
   "solution": "INTERLIS 2.4;\n\nMODEL BrokenStructure (de) AT \"https://example.com\" VERSION \"2026-05-19\" =\n  TOPIC Data =\n    CLASS Building =\n      Name : TEXT*100;\n      Usage : (residential, commercial, public);\n    END Building;\n  END Data;\nEND BrokenStructure.\n",
-  "checks": [
-    { "type": "ili2c-compiles" }
-  ],
-  "reflection": {
-    "question": "Welche Fehlermeldung würdest du zuerst beheben und warum?"
-  }
+  "explanation": "Die Blockenden passen jetzt zu den Deklarationen.",
+  "goals": [
+    {
+      "owner": "BrokenStructure.Data.Building",
+      "name": "Name",
+      "type": "TEXT*100",
+      "message": "Prüfe Name in Building. Erwartet wird TEXT*100."
+    },
+    {
+      "owner": "BrokenStructure.Data.Building",
+      "name": "Usage",
+      "type": "ENUMERATION",
+      "message": "Prüfe Usage in Building. Erwartet wird ENUMERATION.",
+      "values": [
+        "residential",
+        "commercial",
+        "public"
+      ]
+    }
+  ]
 }

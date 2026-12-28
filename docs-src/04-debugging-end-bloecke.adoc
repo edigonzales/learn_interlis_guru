@@ -3,4 +3,24 @@
 
 In dieser Aufgabe gehst du stärker über Compilerfehler: ein fehlendes Semikolon und vertauschte `END`-Blöcke müssen zusammen korrigiert werden.
 
-interlis-lab::labs/04-debugging-end-bloecke.json[storage-key=demo-ili-lab-04-debugging,title="Übung 4: Debugging von END-Blöcken"]
+Kompiliere das Modell, behebe das fehlende Semikolon und ordne die END-Blöcke wieder korrekt zu.
+
+interlis-lab::labs/04-debugging-end-bloecke.json[title="Selbst ausprobieren"]
+
+.Musterlösung
+[%collapsible]
+====
+[source,interlis]
+----
+INTERLIS 2.4;
+
+MODEL BrokenStructure (de) AT "https://example.com" VERSION "2026-05-19" =
+  TOPIC Data =
+    CLASS Building =
+      Name : TEXT*100;
+      Usage : (residential, commercial, public);
+    END Building;
+  END Data;
+END BrokenStructure.
+----
+====

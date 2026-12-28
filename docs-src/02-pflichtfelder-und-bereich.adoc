@@ -3,4 +3,24 @@
 
 Jetzt kommt ein zweiter Schritt dazu: ein obligatorisches Textfeld und ein Zahlenbereich.
 
-interlis-lab::labs/02-pflichtfelder-und-bereich.json[storage-key=demo-ili-lab-02-pflichtfelder,title="Übung 2: Pflichtfelder und Bereich"]
+Ergänze in der Klasse Building die Attribute Name als MANDATORY TEXT*100 und Floors als Bereich 1 .. 60.
+
+interlis-lab::labs/02-pflichtfelder-und-bereich.json[title="Selbst ausprobieren"]
+
+.Musterlösung
+[%collapsible]
+====
+[source,interlis]
+----
+INTERLIS 2.4;
+
+MODEL BuildingDetails (de) AT "https://example.com" VERSION "2026-05-19" =
+  TOPIC Data =
+    CLASS Building =
+      Name : MANDATORY TEXT*100;
+      Floors : 1 .. 60;
+    END Building;
+  END Data;
+END BuildingDetails.
+----
+====

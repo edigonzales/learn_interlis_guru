@@ -2,14 +2,7 @@
 :doctype: book
 
 [.lead]
-Dieses kleine Biblios-Demo zeigt fünf INTERLIS-Lernfragen mit der `interlis-lab-web-component` in einer klaren Progression von einfach zu anspruchsvoller.
-
-[.exercise-meta]
-Wichtig für dieses Demo:
-
-- Die Biblios-Seite wird aus dem aktuellen Workspace gerendert.
-- Die Web Component wird beim Build explizit in Version `0.1.11` aufgelöst.
-- Jede Übung kann direkt im Browser kompiliert werden.
+In fünf Schritten entsteht ein Gebäudemodell. Öffne eine Übung, ändere den Code und wähle «Prüfen». Der Compiler läuft in deinem Browser. Die Rückmeldung zeigt dir auch, was für die Aufgabe noch fehlt.
 
 [.exercise-path]
 == Lernpfad

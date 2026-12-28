@@ -3,4 +3,26 @@
 
 Ab hier kapselst du einen Typ in einer `DOMAIN` und ergänzt zusätzlich eine kleine Enumeration.
 
-interlis-lab::labs/03-domain-und-enum.json[storage-key=demo-ili-lab-03-domain-enum,title="Übung 3: Domain und Enumeration"]
+Lege im TOPIC die DOMAIN BuildingName = TEXT*100 an und ergänze in Building das Attribut Usage als Enumeration mit residential, commercial und public.
+
+interlis-lab::labs/03-domain-und-enum.json[title="Selbst ausprobieren"]
+
+.Musterlösung
+[%collapsible]
+====
+[source,interlis]
+----
+INTERLIS 2.4;
+
+MODEL BuildingKinds (de) AT "https://example.com" VERSION "2026-05-19" =
+  TOPIC Data =
+    DOMAIN BuildingName = TEXT*100;
+
+    CLASS Building =
+      Name : BuildingName;
+      Usage : (residential, commercial, public);
+    END Building;
+  END Data;
+END BuildingKinds.
+----
+====

@@ -1,37 +1,39 @@
 {
-  "id": "demo-03-domain-und-enum",
-  "title": "Domain und Enumeration",
-  "type": "guided",
-  "level": "intermediate",
-  "goal": "Du kannst einen eigenen Typ über DOMAIN definieren und ihn in einer Klasse wiederverwenden.",
-  "explanation": "Eine DOMAIN gibt einem Typ einen Namen. Das hilft, wenn derselbe Typ mehrfach verwendet werden soll. Eine Enumeration beschreibt eine kleine Liste erlaubter Werte.",
-  "task": "Lege im TOPIC die DOMAIN BuildingName = TEXT*100 an und ergänze in Building das Attribut Usage als Enumeration mit residential, commercial und public.",
-  "initialCode": "INTERLIS 2.4;\n\nMODEL BuildingKinds (de) AT \"https://example.com\" VERSION \"2026-05-19\" =\n  TOPIC Data =\n    !! TODO: DOMAIN BuildingName = TEXT*100;\n\n    CLASS Building =\n      Name : BuildingName;\n      !! TODO: Usage ergänzen\n    END Building;\n  END Data;\nEND BuildingKinds.\n",
+  "id": "03-domain-und-enum",
+  "mode": "exercise",
+  "question": "Lege im TOPIC die DOMAIN BuildingName = TEXT*100 an und ergänze in Building das Attribut Usage als Enumeration mit residential, commercial und public.",
+  "entry": "Aufgabe.ili",
+  "initialCode": "INTERLIS 2.4;\n\nMODEL BuildingKinds (de) AT \"https://example.com\" VERSION \"2026-05-19\" =\n  TOPIC Data =\n    !! TODO: Wertebereich für den Gebäudenamen ergänzen\n\n    CLASS Building =\n      Name : BuildingName;\n      !! TODO: Usage ergänzen\n    END Building;\n  END Data;\nEND BuildingKinds.\n",
   "hints": [
-    { "text": "DOMAIN kann direkt im TOPIC stehen, noch vor der CLASS." },
-    { "text": "Die Enumeration steht direkt rechts vom Doppelpunkt in Klammern." },
-    { "text": "Die Zielzeilen sind DOMAIN BuildingName = TEXT*100; und Usage : (residential, commercial, public);" }
+    "DOMAIN kann direkt im TOPIC stehen, noch vor der CLASS.",
+    "Die Enumeration steht direkt rechts vom Doppelpunkt in Klammern.",
+    "Die Zielzeilen sind DOMAIN BuildingName = TEXT*100; und Usage : (residential, commercial, public);"
   ],
   "solution": "INTERLIS 2.4;\n\nMODEL BuildingKinds (de) AT \"https://example.com\" VERSION \"2026-05-19\" =\n  TOPIC Data =\n    DOMAIN BuildingName = TEXT*100;\n\n    CLASS Building =\n      Name : BuildingName;\n      Usage : (residential, commercial, public);\n    END Building;\n  END Data;\nEND BuildingKinds.\n",
-  "checks": [
-    { "type": "ili2c-compiles" },
+  "explanation": "Eine DOMAIN gibt einem Typ einen Namen. Das hilft, wenn derselbe Typ mehrfach verwendet werden soll. Eine Enumeration beschreibt eine kleine Liste erlaubter Werte.",
+  "goals": [
     {
-      "type": "contains-text",
-      "text": "DOMAIN BuildingName = TEXT*100;",
-      "message": "Die DOMAIN BuildingName fehlt noch."
+      "owner": "BuildingKinds.Data.BuildingName",
+      "name": "declared type",
+      "type": "TEXT*100",
+      "message": "Definiere BuildingName als TEXT*100."
     },
     {
-      "type": "contains-text",
-      "text": "Name : BuildingName;",
-      "message": "Die Klasse verwendet die DOMAIN BuildingName noch nicht."
+      "owner": "BuildingKinds.Data.Building",
+      "name": "Name",
+      "type": "BuildingName",
+      "message": "Prüfe Name in Building. Erwartet wird BuildingName."
     },
     {
-      "type": "contains-text",
-      "text": "Usage : (residential, commercial, public);",
-      "message": "Die Enumeration für Usage fehlt noch."
+      "owner": "BuildingKinds.Data.Building",
+      "name": "Usage",
+      "type": "ENUMERATION",
+      "message": "Prüfe Usage in Building. Erwartet wird ENUMERATION.",
+      "values": [
+        "residential",
+        "commercial",
+        "public"
+      ]
     }
-  ],
-  "reflection": {
-    "question": "Welchen Vorteil hat die DOMAIN BuildingName gegenüber einem direkt ausgeschriebenen TEXT*100?"
-  }
+  ]
 }
