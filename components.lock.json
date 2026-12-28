@@ -1,30 +1,34 @@
 {
-  "archive": "biblios-a935db764117b799.tar.gz",
+  "archive": "biblios-b515e10c870ecfcc.tar.gz",
   "files": {
     "build/biblios.jar": "61644907e4864c37500b364cd32db3a7b628c4053e3c269c9fa5cd3e5f080939",
     "build/check-lessons.mjs": "eaa4ef90ac17b7e42f4e71b5dc5688eb0387d9a924dc90950ae9ee11de416e4d",
     "build/validate.mjs": "b9d9a3102bf44add218a727028034ce473d0fb26e030a36c5fef4ddd1bf8550f",
-    "components/v467f7c0152097464/diagram/component.json": "26073da589209d4d8770b73c78d613d880f30fac72b9fbbc0f5a0023e73a748e",
-    "components/v467f7c0152097464/diagram/element.js": "a7a1c431c524c625980c906830616097b36d080a78d4d917971e55b5951cee10",
-    "components/v467f7c0152097464/diagram/register.js": "251e7eb00bfbd8b8728db23bac8c09ccddfd9219c417fd13a487e587873b2f65",
-    "components/v467f7c0152097464/lab/LICENSE": "a293b10634f7e1c0464898c9353c4d4e13b3786342845ffc53142eac31324dea",
-    "components/v467f7c0152097464/lab/compiler.js": "b5ac6b351327de74cebfacd4702bd861e3e0fd2f05fed4cbb4dce9c96abf62e4",
-    "components/v467f7c0152097464/lab/component.json": "d74d85df9b7d936efbdcd5e87a8f5cf4898f631359e25c710c90c273f12cf50b",
-    "components/v467f7c0152097464/lab/edit.js": "a47f740ff26f99a4e3b8aa187a135b47bfe211b3b3da9a8fe8bc5c54c8e37046",
-    "components/v467f7c0152097464/lab/interlis-lab.js": "a1625611613a08e030d3fde7f108789c8670cbb251c5c69e3136f04188ccc8b6",
-    "components/v467f7c0152097464/lab/register.js": "8927a5139c1ef666b8eb99b89b7ce0939b42d8e671bc3970b5176bb1797115ee",
-    "components/v467f7c0152097464/runtime/LICENSE": "91904e7f7a936e2f873b6c7d893b34ecc43fa9f2beffe96a9d8e24c9ad449798",
-    "components/v467f7c0152097464/runtime/UNICODE-LICENSE.txt": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96",
-    "components/v467f7c0152097464/runtime/compiler-client.js": "ad98cbb2278685639f6b627cee29fa222fe28144633e54ab25970a16c41bfeef",
-    "components/v467f7c0152097464/runtime/compiler-service.js": "dbd53b17ed2b2c140af7f080535965eab2386ab7ea7a534cf805e0e0df8de3cb",
-    "components/v467f7c0152097464/runtime/component.json": "8c2ac8571cf8f22bdbdf80630fd2ee58cd360389036690ed829fa3df27a89ef7",
-    "components/v467f7c0152097464/runtime/interlis-compiler.wasm": "e68bc10888a6a6f09487a8cfcff8b11ba3f1371a87516555cca46b83c5a5db61",
-    "components/v467f7c0152097464/runtime/interlis-compiler.wasm-runtime.js": "d81c1f2df55a6bf5a2806346907000a06743542db279d80e49ceea6f87ef7406",
-    "components/v467f7c0152097464/runtime/licenses/ANTLR-BSD-3-Clause.txt": "3db1fb3ee79a4b4f9918fc4d0f6133bf18a3cf787f126cd22f8aa9b862281c0c",
-    "components/v467f7c0152097464/runtime/licenses/LICENSE": "f5ec69b094d025491e0402e5c76aea76feba4bcaba1d9b49d29c4e11acf74c15",
-    "components/v467f7c0152097464/runtime/licenses/NOTICE": "6222fc8a2e1d4de96ee4c94f85bd4f713c9144acf912ac1c8ea2406ced21a8e2",
-    "components/v467f7c0152097464/runtime/worker.js": "3cdf3d39c5824e2d8f49637c4cc2aa7794e23bbde5fc4627aa8c8470810ed83a",
-    "web-components.yml": "0b5e757f3587c64226b7a6ac768622beccfb1c487a218592c80d478e5fc005b6"
+    "components/v790c33d0ed27568c/diagram/component.json": "fb16466e9a910c4dcc75d6deedc2a6c6d1426f487b1ab2f2412954b0c77e2ef7",
+    "components/v790c33d0ed27568c/diagram/element.js": "b60c39aed97a8e361b6d1218bbe94b6631d0b08798624917315ccde29a2d3c90",
+    "components/v790c33d0ed27568c/diagram/register.js": "5f7d381b9852aabe2389b5aa88fa3766adc7df9e0e29701e87dbf3edac807e5c",
+    "components/v790c33d0ed27568c/lab/LICENSE": "a293b10634f7e1c0464898c9353c4d4e13b3786342845ffc53142eac31324dea",
+    "components/v790c33d0ed27568c/lab/cardinality.js": "0c7a378a52e898c686df1165d8b92e404a0861f08f28b2d7cb65561c8719e0c0",
+    "components/v790c33d0ed27568c/lab/compiler.js": "e7cde226092ccf3866046e3b05a51ddaba24a0dd248432d5572153bdcedb0b03",
+    "components/v790c33d0ed27568c/lab/component.json": "67073a65c3d7dc2777d642c72db73f610669bd435a9f9fb4a54a4aedd2a5554a",
+    "components/v790c33d0ed27568c/lab/edit.js": "a47f740ff26f99a4e3b8aa187a135b47bfe211b3b3da9a8fe8bc5c54c8e37046",
+    "components/v790c33d0ed27568c/lab/interlis-lab.js": "10fb13d274a61989d75bc41ca9e97afe67e06ea926684ddc4f643a5234aba006",
+    "components/v790c33d0ed27568c/lab/lab.js": "04bce9d90e9f611ba29df07c42c259495b94dd55363e78048c0c49cd0e9a8155",
+    "components/v790c33d0ed27568c/lab/register.js": "8927a5139c1ef666b8eb99b89b7ce0939b42d8e671bc3970b5176bb1797115ee",
+    "components/v790c33d0ed27568c/lab/scene.js": "fd13e66328f78f836e0c6ad52284229cf4809cd220e81b4eb649e78953a78bf4",
+    "components/v790c33d0ed27568c/lab/wind.js": "58ae86d9f0384113cf3bb1c55cd16817015f6a3d12f4212e036f0368a2d2e339",
+    "components/v790c33d0ed27568c/runtime/LICENSE": "91904e7f7a936e2f873b6c7d893b34ecc43fa9f2beffe96a9d8e24c9ad449798",
+    "components/v790c33d0ed27568c/runtime/UNICODE-LICENSE.txt": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96",
+    "components/v790c33d0ed27568c/runtime/compiler-client.js": "ad98cbb2278685639f6b627cee29fa222fe28144633e54ab25970a16c41bfeef",
+    "components/v790c33d0ed27568c/runtime/compiler-service.js": "dbd53b17ed2b2c140af7f080535965eab2386ab7ea7a534cf805e0e0df8de3cb",
+    "components/v790c33d0ed27568c/runtime/component.json": "8c2ac8571cf8f22bdbdf80630fd2ee58cd360389036690ed829fa3df27a89ef7",
+    "components/v790c33d0ed27568c/runtime/interlis-compiler.wasm": "e68bc10888a6a6f09487a8cfcff8b11ba3f1371a87516555cca46b83c5a5db61",
+    "components/v790c33d0ed27568c/runtime/interlis-compiler.wasm-runtime.js": "d81c1f2df55a6bf5a2806346907000a06743542db279d80e49ceea6f87ef7406",
+    "components/v790c33d0ed27568c/runtime/licenses/ANTLR-BSD-3-Clause.txt": "3db1fb3ee79a4b4f9918fc4d0f6133bf18a3cf787f126cd22f8aa9b862281c0c",
+    "components/v790c33d0ed27568c/runtime/licenses/LICENSE": "f5ec69b094d025491e0402e5c76aea76feba4bcaba1d9b49d29c4e11acf74c15",
+    "components/v790c33d0ed27568c/runtime/licenses/NOTICE": "6222fc8a2e1d4de96ee4c94f85bd4f713c9144acf912ac1c8ea2406ced21a8e2",
+    "components/v790c33d0ed27568c/runtime/worker.js": "3cdf3d39c5824e2d8f49637c4cc2aa7794e23bbde5fc4627aa8c8470810ed83a",
+    "web-components.yml": "63d4634020ac79dc99e5e4ea03855ca13543f0111f9354fa1e88cee28ee27655"
   },
   "packages": {
     "diagram": {
@@ -32,13 +36,13 @@
       "compiler": "e48ca64c37a3398b9211b98ba09bbe287452b530",
       "name": "diagram",
       "protocol": "interlis.compiler/3.1",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     "lab": {
       "api": 1,
       "name": "lab",
       "protocol": "interlis.compiler/3.1",
-      "version": "2.0.0"
+      "version": "2.1.0"
     },
     "runtime": {
       "api": 1,
@@ -48,5 +52,5 @@
       "version": "1.0.0"
     }
   },
-  "sha256": "a935db764117b799ad646a02286edf4df93f01147068ff36b81c1d60e9bcf386"
+  "sha256": "b515e10c870ecfccc82f05da216a636252eb29fcbedd256aa916ea4db6ec0875"
 }
